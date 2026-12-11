@@ -1,0 +1,10 @@
+/* Dec 11 follow-up: engineering-style pictograms, restrained palette */
+#env-products .isu-env-icon{width:66px;height:66px;display:grid;place-items:center;border:1px solid #cbd8de;border-radius:5px;background:#f6f9fa;color:#20576b;margin:0 0 18px}
+#env-products .isu-env-icon svg{width:46px;height:46px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.5}
+#env-products .isu-env-icon--small{width:56px;height:56px;background:#fff}
+#env-products .isu-env-icon--small svg{width:40px;height:40px}
+#env-products .env-tech article,#env-products .env-legacy-columns article{min-width:0}
+#history .a32-history-list{display:block}
+#history .a32-history-item time{font-variant-numeric:tabular-nums}
+#history .a32-history-item p{min-width:0}
+@media(max-width:760px){#env-products .isu-env-icon{width:58px;height:58px}#env-products .isu-env-icon svg{width:41px;height:41px}}
