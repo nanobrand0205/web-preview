@@ -1,0 +1,38 @@
+/* company editorial v2 - isolated styles; common headers/footers remain unchanged */
+.a32-company-main .company-eyebrow{font-size:12px;letter-spacing:.16em;color:#277588;font-weight:800}
+.a32-company-main .company-source-note{font-size:12px;line-height:1.8;color:#62747b;padding:14px 18px;background:#f4f7f8;border-left:3px solid #c8d9df;margin-top:24px}
+.a32-company-main .company-story-layout{display:grid;grid-template-columns:1.06fr .94fr;align-items:center;gap:clamp(28px,5vw,80px)}
+.a32-company-main .company-story-photo,.a32-company-main .company-process-gallery figure,.a32-company-main .company-wide-figure{margin:0}
+.a32-company-main .company-story-photo img{display:block;width:100%;aspect-ratio:1.52;object-fit:cover;border-radius:2px}
+.a32-company-main figcaption{font-size:12px;color:#73848a;line-height:1.7;margin-top:10px}
+.a32-company-main .company-story-copy h3{font-size:clamp(25px,2.8vw,37px);margin:13px 0 22px;letter-spacing:-.04em}
+.a32-company-main .company-story-copy p{font-size:15px;color:#455960;margin-bottom:17px}
+.a32-company-main .company-text-link{display:inline-flex;color:#166b7a;text-decoration:none;border-bottom:1px solid #166b7a;padding-bottom:5px;font-size:14px;font-weight:800;margin-top:10px}
+.a32-company-main .company-milestones{display:grid;grid-template-columns:repeat(4,1fr);margin-top:55px;border-top:1px solid #d9e3e6;border-bottom:1px solid #d9e3e6}
+.a32-company-main .company-milestones>div{padding:24px 21px;border-right:1px solid #d9e3e6;display:grid;gap:5px}
+.a32-company-main .company-milestones>div:last-child{border-right:0}
+.a32-company-main .company-milestones b{font-size:30px;color:#1c677b;letter-spacing:-.04em}
+.a32-company-main .company-milestones strong{font-size:16px}
+.a32-company-main .company-milestones small{font-size:12px;color:#64777e}
+.a32-company-main .company-president{background:#f2f6f7}
+.a32-company-main .company-president-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,5vw,82px)}
+.a32-company-main .company-president-accent{display:flex;flex-direction:column;background:#17343e;color:#fff;padding:clamp(26px,4vw,58px);min-height:570px}
+.a32-company-main .company-president-symbol{font-family:Georgia,serif;font-size:95px;line-height:1;color:#71a5ac}
+.a32-company-main .company-president-accent strong{font-weight:500;font-size:clamp(24px,3vw,39px);line-height:1.55;letter-spacing:.02em}
+.a32-company-main .company-president-accent>span{font-size:11px;letter-spacing:.17em;color:#bdd6db;margin-top:22px}
+.a32-company-main .company-president-photo-pending{font-size:12px;color:#c8d5d8;line-height:1.8;margin-top:auto;border-top:1px solid #4a666e;padding-top:20px}
+.a32-company-main .company-president-words{padding:10px 0}
+.a32-company-main .company-president-words h3{font-size:clamp(25px,2.8vw,37px);margin:12px 0 27px}
+.a32-company-main .company-president-words>p:not(.company-source-note){font-size:15px;line-height:2.1;color:#3f565f;margin-bottom:18px}
+.a32-company-main .company-president-signature{text-align:right;border-top:1px solid #c9d6da;padding-top:23px;margin-top:30px}
+.a32-company-main .company-president-signature span{display:block;font-size:12px;color:#4a6068;margin-bottom:8px}
+.a32-company-main .company-president-signature strong{font-size:18px}
+.a32-company-main .company-wide-figure{margin-top:38px;overflow:hidden}
+.a32-company-main .company-wide-figure img{width:100%;max-height:340px;object-fit:cover;object-position:center 48%;display:block}
+.a32-company-main .company-process-gallery{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.a32-company-main .company-process-gallery img{width:100%;height:210px;object-fit:cover;display:block}
+.a32-company-main .company-process-gallery figcaption{font-weight:700;color:#4b626b}
+.a32-company-main .a32-anchor-nav a{white-space:nowrap}
+.a32-company-main .company-story,.a32-company-main .company-president{scroll-margin-top:100px}
+@media(max-width:900px){.a32-company-main .company-story-layout,.a32-company-main .company-president-grid{grid-template-columns:1fr}.a32-company-main .company-president-accent{min-height:300px}.a32-company-main .company-milestones{grid-template-columns:repeat(2,1fr)}.a32-company-main .company-milestones>div:nth-child(2){border-right:0}.a32-company-main .company-milestones>div:nth-child(-n+2){border-bottom:1px solid #d9e3e6}}
+@media(max-width:600px){.a32-company-main .company-process-gallery{grid-template-columns:1fr}.a32-company-main .company-process-gallery img{height:220px}.a32-company-main .company-story-photo img{aspect-ratio:4/3}.a32-company-main .company-milestones b{font-size:24px}.a32-company-main .company-milestones>div{padding:17px 13px}.a32-company-main .company-president-accent{padding:32px 25px}.a32-company-main .company-president-words>p:not(.company-source-note){font-size:14px}.a32-company-main .company-story-copy p{font-size:14px}}

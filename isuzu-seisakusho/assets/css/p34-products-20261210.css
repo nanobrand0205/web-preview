@@ -1,0 +1,20 @@
+/* P34 product-area-only review layer; no changes to common CSS or JS */
+.p34-section-nav{position:sticky;top:var(--header-height, 90px);z-index:21;background:#fff;border-top:1px solid #e7eef1;border-bottom:1px solid #d7e1e6;box-shadow:0 4px 14px rgba(3,31,44,.06)}
+.p34-section-nav-inner{display:flex;align-items:center;gap:clamp(18px,2.5vw,38px);max-width:1280px;margin:auto;padding:16px 24px;overflow-x:auto;scrollbar-width:thin;white-space:nowrap}
+.p34-section-nav a{color:#17394b;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.02em;padding:7px 0;border-bottom:2px solid transparent}
+.p34-section-nav a:hover,.p34-section-nav a:focus-visible,.p34-section-nav a[aria-current="location"]{border-color:#116b7c;color:#0c5362}
+#categories,#model-finder,#related-products,#catalog,#product-help,#a32-series-overview,#product-format-comparison,#p34-model-list,#p34-product-docs{scroll-margin-top:175px}
+.a28-model-card .a28-model-visual{background:#f5f8f9;min-height:230px}
+.a28-model-card .a28-model-visual img{object-fit:contain;object-position:center;width:100%;height:230px}
+.a28-model-visual small{background:rgba(255,255,255,.94);font-size:11px;color:#34505e}
+.p34-catalog-lead{background:linear-gradient(105deg,#eff5f7,#fff);border-bottom:1px solid #d7e4e8;padding:50px 0}
+.p34-lead-inner{display:grid;grid-template-columns:1.5fr 1fr;gap:52px;align-items:center}.p34-lead-inner h2{font-size:clamp(23px,3vw,34px);line-height:1.35;margin:13px 0}.p34-lead-inner p{max-width:650px;line-height:1.9;color:#36515f}
+.p34-review-only{border-left:3px solid #9cb0ba;background:white;padding:12px 18px;font-size:12px!important;color:#566d78!important}
+.p34-lead-actions{display:grid;gap:14px}.p34-lead-actions a,.p34-model-help a{display:block;border:1px solid #bbced6;background:white;color:#163b4c;padding:13px 17px;text-decoration:none;font-weight:700}
+.p34-lead-actions .p34-cta{color:white;background:#173d50;border-color:#173d50}
+.p34-model-help{margin:34px 0;padding:27px;background:#f0f5f6;border:1px solid #d9e6e9}.p34-model-help h2{font-size:22px}.p34-model-help p{line-height:1.8}.p34-model-help>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:800px){.p34-section-nav{top:var(--header-height, 64px)}.p34-section-nav-inner{padding:11px 16px;gap:20px}.p34-lead-inner{grid-template-columns:1fr;gap:20px}.p34-model-help>div{grid-template-columns:1fr}#categories,#model-finder,#related-products,#catalog,#product-help,#a32-series-overview,#product-format-comparison,#p34-model-list,#p34-product-docs{scroll-margin-top:126px}}
+
+.p34-catalogue-source{font-size:11px!important;color:#66808b!important;font-weight:600!important;letter-spacing:.02em;margin:2px 0 10px!important}
+
+.p34-model-visual{max-width:680px;margin:22px 0 30px;background:#f4f7f8;border:1px solid #dbe7eb;padding:12px}.p34-model-visual img{display:block;width:100%;max-height:380px;object-fit:contain}.p34-model-visual figcaption{color:#526f7e;font-size:12px;line-height:1.6;margin-top:9px}

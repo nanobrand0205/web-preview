@@ -1,16 +1,31 @@
-/* Cross-area review update / 2026-12-11. No production approval implied. */
-@media(max-width:767px){
- .p34-section-nav,.a32-anchor-nav,.recruit-anchorbar{isolation:isolate;position:relative}
- .p34-section-nav::after,.a32-anchor-nav::after,.recruit-anchorbar::after{content:'›';position:absolute;right:0;top:0;bottom:0;display:flex;align-items:center;justify-content:center;pointer-events:none;width:26px;color:#214555;font-size:23px;font-weight:650;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.96) 68%)}
- .p34-section-nav-inner,.a32-anchor-nav>.container,.recruit-anchorbar>.container{scroll-behavior:smooth;scroll-padding-inline:24px;-webkit-overflow-scrolling:touch}
+/* Sitewide integration: horizontal section navigation discoverability; review stage */
+@media (max-width: 767px) {
+ .p34-section-nav,.a32-anchor-nav,.recruit-anchorbar{isolation:isolate}
+ .p34-section-nav::after,.a32-anchor-nav::after,.recruit-anchorbar::after{
+   content:'›';position:absolute;right:0;top:0;bottom:0;display:flex;align-items:center;
+   justify-content:center;pointer-events:none;width:26px;color:#214555;font-size:23px;font-weight:650;
+   background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.96) 68%);
+ }
+ .p34-section-nav-inner,.a32-anchor-nav>.container,.recruit-anchorbar>.container{
+   scroll-behavior:smooth;scroll-padding-inline:24px;-webkit-overflow-scrolling:touch;
+ }
  .p34-section-nav a,.a32-anchor-nav a,.recruit-anchorbar a{min-height:40px;display:inline-flex;align-items:center}
- .a32-company-main .company-story-layout,.a32-company-main .company-president-grid{grid-template-columns:minmax(0,1fr)}
- .a32-company-main .company-story-layout>*{min-width:0;max-width:100%}
- .a32-company-main .company-story-photo img,.page-series-climate img{max-width:100%;height:auto}
- .a28-product-spec-grid{grid-template-columns:minmax(0,1fr)}
- .a28-product-spec-grid .a28-model-card,.a28-product-spec-grid .a28-model-visual,.a28-product-spec-grid .a28-model-copy{min-width:0;max-width:100%}
- .a28-product-spec-grid .a28-model-visual img{max-width:100%;width:100%}
- .a28-product-spec-grid .a28-model-copy dl div{grid-template-columns:minmax(0,105px) minmax(0,1fr)}
- .a28-product-spec-grid .a28-model-copy{overflow-wrap:anywhere}
 }
-@media(prefers-reduced-motion:reduce){.p34-section-nav-inner,.a32-anchor-nav>.container,.recruit-anchorbar>.container{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.p34-section-nav-inner,.a32-anchor-nav>.container,.recruit-anchorbar>.container{scroll-behavior:auto}}
+/* Integration regression guard: wide intrinsic media must not force mobile overflow. */
+@media (max-width: 767px) {
+ .a32-company-main .company-story-layout,
+ .a32-company-main .company-president-grid {grid-template-columns:minmax(0,1fr)}
+ .a32-company-main .company-story-layout>* {min-width:0;max-width:100%}
+ .a32-company-main .company-story-photo img {max-width:100%;height:auto}
+ .page-series-climate img {max-width:100%;height:auto}
+}
+@media (max-width: 767px) {
+ .a28-product-spec-grid {grid-template-columns:minmax(0,1fr)}
+ .a28-product-spec-grid .a28-model-card,
+ .a28-product-spec-grid .a28-model-visual,
+ .a28-product-spec-grid .a28-model-copy {min-width:0;max-width:100%}
+ .a28-product-spec-grid .a28-model-visual img {max-width:100%;width:100%}
+ .a28-product-spec-grid .a28-model-copy dl div {grid-template-columns:minmax(0,105px) minmax(0,1fr)}
+ .a28-product-spec-grid .a28-model-copy {overflow-wrap:anywhere}
+}
