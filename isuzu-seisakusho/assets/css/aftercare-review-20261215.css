@@ -31,3 +31,17 @@
 @media(max-width:480px){.ap-wrap{padding:0 17px}.ap-two,.ap-trio,.ap-steps,.ap-links{grid-template-columns:1fr}.ap-card{padding:22px}.ap-actions{flex-direction:column}.ap-sec .ap-cta{width:100%}.ap-steps>article:not(:last-child):after{content:"↓";top:auto;bottom:-21px;right:50%}}
 
 @media(max-width:520px){.ap-sec .ap-cta{box-sizing:border-box;max-width:100%}.ap-sec .ap-card{min-width:0;overflow-wrap:anywhere}}
+
+/* 2026-12-16: Standard equipment ownership chronology, no unapproved prices */
+.ap-modelcase{padding:30px clamp(16px,3vw,32px);margin:30px 0 38px;background:#e8f2ef;border:1px solid #d1e2de}
+.ap-modelcase h3{font-size:clamp(23px,2.5vw,32px);margin:5px 0 13px}
+.ap-life-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;list-style:none;margin:28px 0 20px;padding:0}
+.ap-life-flow li{min-width:0;position:relative;background:white;border-top:4px solid #247765;padding:20px 15px}
+.ap-life-flow li:not(:last-child):after{content:"→";position:absolute;right:-16px;top:45%;z-index:2;color:#17725f;font-size:24px}
+.ap-life-no{display:inline-flex;width:37px;height:37px;border-radius:50%;background:#e8f4ef;color:#12604e;align-items:center;justify-content:center;font-size:12px;font-weight:800;margin:0 0 12px}
+.ap-modelcase .ap-life-time{font-size:12px;font-weight:700;color:#176653;margin:0 0 8px}
+.ap-life-flow h4{font-size:17px;line-height:1.5;color:#143d42;margin:0 0 9px}
+.ap-modelcase .ap-life-flow p{font-size:13px;line-height:1.75}
+.ap-model-foot{background:white;border-left:4px solid #24806a;padding:19px;display:flex;gap:18px;align-items:flex-start}.ap-model-foot p{flex:1;font-size:13px}
+@media(max-width:900px){.ap-life-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.ap-life-flow li:nth-child(2):after{content:"↓";top:auto;bottom:-24px;right:48%}}
+@media(max-width:520px){.ap-modelcase{padding:20px 13px}.ap-life-flow{grid-template-columns:1fr}.ap-life-flow li:not(:last-child):after,.ap-life-flow li:nth-child(2):after{content:"↓";top:auto;bottom:-22px;right:49%}.ap-model-foot{display:block}.ap-model-foot .ap-cta{margin-top:12px}}
