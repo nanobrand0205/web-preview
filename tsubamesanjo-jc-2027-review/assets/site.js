@@ -57,3 +57,23 @@ let newstag='all';const newsbuttons=$$('[data-news-filter]');newsbuttons.forEach
 })();
 
 (() => {document.querySelectorAll('[data-topics]').forEach(section=>{const list=section.querySelector('.topic-strip');const buttons=Array.from(section.querySelectorAll('[data-topic-filter]'));buttons.forEach(btn=>btn.addEventListener('click',()=>{buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));list.querySelectorAll('[data-topic-category]').forEach(item=>item.hidden=btn.dataset.topicFilter!=='すべて' && item.dataset.topicCategory!==btn.dataset.topicFilter);list.scrollTo({left:0,behavior:'auto'});}));const scroll=dir=>{const item=list.querySelector('.topic-entry:not([hidden])');if(item) list.scrollBy({left:dir*(item.getBoundingClientRect().width+20),behavior:'smooth'});};section.querySelector('[data-topic-prev]')?.addEventListener('click',()=>scroll(-1));section.querySelector('[data-topic-next]')?.addEventListener('click',()=>scroll(1));});})();
+
+(() => {
+ const root=document.querySelector('.jc27-sunrise');if(!root)return;
+ const slides=[...root.querySelectorAll('.jc-hero-slide')],dots=[...root.querySelectorAll('[data-hero-slide]')];
+ if(slides.length<2)return;
+ const pause=root.querySelector('.jc-hero-pause'),label=root.querySelector('.jc-hero-photo-label');
+ const labels=['','過年度活動写真：地域の祭り','過年度活動写真：メンバーの活動'];
+ let index=0,timer=null,paused=window.matchMedia('(prefers-reduced-motion: reduce)').matches,hovering=false,focused=false;
+ function show(i){index=(i+slides.length)%slides.length;slides.forEach((s,j)=>s.classList.toggle('is-active',j===index));dots.forEach((d,j)=>d.setAttribute('aria-current',String(j===index)));label.hidden=!labels[index];label.textContent=labels[index];}
+ function stop(){if(timer!==null)clearInterval(timer);timer=null;}
+ function schedule(){stop();if(!paused&&!hovering&&!focused&&!document.hidden)timer=setInterval(()=>show(index+1),5000);}
+ function sync(){pause.setAttribute('aria-pressed',String(paused));pause.setAttribute('aria-label',paused?'自動切替を再開':'自動切替を一時停止');pause.textContent=paused?'▶':'Ⅱ';schedule();}
+ dots.forEach((b,i)=>b.addEventListener('click',()=>{show(i);schedule()}));
+ root.querySelector('.jc-hero-prev').addEventListener('click',()=>{show(index-1);schedule()});
+ root.querySelector('.jc-hero-next').addEventListener('click',()=>{show(index+1);schedule()});
+ pause.addEventListener('click',()=>{paused=!paused;sync()});
+ root.addEventListener('mouseenter',()=>{hovering=true;stop()});root.addEventListener('mouseleave',()=>{hovering=false;schedule()});
+ root.addEventListener('focusin',()=>{focused=true;stop()});root.addEventListener('focusout',()=>{requestAnimationFrame(()=>{focused=root.contains(document.activeElement);schedule()})});
+ document.addEventListener('visibilitychange',schedule);show(0);sync();
+})();
