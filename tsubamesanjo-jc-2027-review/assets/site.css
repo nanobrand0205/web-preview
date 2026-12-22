@@ -298,3 +298,9 @@
 @media(min-width:1100px){.jc-classic-grid .feature-tile--history .feature-tile__picture{clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}}
 @media(max-width:768px){.jc-classic-grid{padding:0 13px;grid-template-columns:1fr;gap:11px;margin:14px auto 36px}.jc-classic-grid .feature-tile,.jc-classic-grid .feature-tile--people,.jc-classic-grid .feature-tile--join,.jc-classic-grid .feature-tile--history{height:174px;grid-column:auto}.jc-classic-grid .feature-tile__copy,.jc-classic-grid .feature-tile--people .feature-tile__copy,.jc-classic-grid .feature-tile--join .feature-tile__copy,.jc-classic-grid .feature-tile--history .feature-tile__copy{flex-basis:53%;padding:13px 3px 13px 14px}.jc-classic-grid .feature-tile__copy h2{font-size:clamp(18px,5.8vw,26px);margin:5px 0 6px}.jc-classic-grid .feature-tile__eyebrow{gap:7px}.jc-classic-grid .feature-tile__eyebrow em{font-size:23px}.jc-classic-grid .feature-tile__eyebrow span{font-size:8px}.jc-classic-grid .feature-tile__copy p{font-size:11px}.jc-classic-grid .feature-tile__arrow{width:35px;height:35px;font-size:22px}}
 @media(min-width:769px){.jc-classic-grid .feature-tile--people,.jc-classic-grid .feature-tile--join,.jc-classic-grid .feature-tile--history{height:245px}.jc-classic-grid .feature-tile--people .feature-tile__picture img{object-position:center 37%}.jc-classic-grid .feature-tile--join .feature-tile__picture img{object-position:center 46%}.jc-classic-grid .feature-tile--history .feature-tile__picture img{object-position:center 57%}}
+
+/* SNS: keep each account action aligned along the bottom of its row. */
+.jc-social-widgets{align-items:stretch}
+.jc-social-panel{display:flex;flex-direction:column}
+.jc-social-panel>.jc-instagram-grid,.jc-social-panel>.jc-widget-fallback{margin-bottom:10px}
+.jc-social-panel>.jc-social-account{margin-top:auto;flex-shrink:0}
