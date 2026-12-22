@@ -32,14 +32,17 @@ let newstag='all';const newsbuttons=$$('[data-news-filter]');newsbuttons.forEach
   if (!picker || !guide || !status || !body || !submit) return;
   const copy = {
     general: '相談の種類を選ぶと、事務局に伝えるとよい内容が表示されます。',
-    join: '見学希望日や、入会条件・活動について事前に知りたいことをお伝えください。',
+    join: '入会条件や活動内容、手続きについて確認したいことをお伝えください。',
     employee: '参加を検討している社員の人数や、経験してほしいこと、活動時間や費用のご質問をお伝えください。',
     support: '関心のある地域活動や、賛助会員制度について確認したい条件をお伝えください。',
     collab: '一緒に取り組みたい事業や、提供できる技術・会場などをお伝えください。',
-    event: 'イベント名や日程など、何についてのご相談か分かる情報をお伝えください。'
+    event: '事業名や日程、事業についてのご質問をお伝えください。',
+    other: 'お問い合わせ内容をお伝えください。'
   };
   const urlValue = new URLSearchParams(window.location.search).get('purpose');
-  if (Object.hasOwn(copy, urlValue)) picker.value = urlValue;
+  const aliases = {employee:'join',collab:'event'};
+  const selectedPurpose = aliases[urlValue] || urlValue;
+  if (Array.from(picker.options).some(o=>o.value===selectedPurpose)) picker.value = selectedPurpose;
   const update = () => {
     guide.textContent = copy[picker.value];
     body.placeholder = picker.value === 'general' ? 'ご相談内容をお書きください' : copy[picker.value];

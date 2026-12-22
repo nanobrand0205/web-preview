@@ -1,0 +1,12 @@
+/* 2027 delegate list: organization and names only. */
+.jc-delegation-intro{max-width:780px;font-size:16px;line-height:1.8;margin:0 0 30px;color:#33485b}
+.jc-delegation-list{display:grid;gap:34px;max-width:980px;margin:0 auto}
+.jc-delegation-group{min-width:0}
+.jc-delegation-group h3{display:flex;align-items:baseline;gap:14px;margin:0;border-bottom:2px solid #173d64;padding:0 0 10px;font-size:clamp(20px,2.3vw,28px);color:#173d64}
+.jc-delegation-group h3 span{font-size:11px;font-weight:700;letter-spacing:.09em;color:#496782}
+.jc-delegation-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px;text-align:left;color:#263644;background:#fff}
+.jc-delegation-table th,.jc-delegation-table td{padding:10px 15px;border-bottom:1px solid #dce3e8;overflow-wrap:anywhere;vertical-align:top;line-height:1.55}
+.jc-delegation-table th{color:#466582;background:#edf3f6;font-size:12px;font-weight:700}
+.jc-delegation-table th:first-child{width:46%}.jc-delegation-table th:nth-child(2){width:23%}
+.jc-delegation-table td:last-child{font-weight:650;color:#173d64}
+@media(max-width:620px){.jc-delegation-list{gap:26px}.jc-delegation-group h3{display:block;font-size:21px}.jc-delegation-group h3 span{display:block;margin-bottom:4px}.jc-delegation-intro{font-size:14px}.jc-delegation-table{font-size:12px}.jc-delegation-table th,.jc-delegation-table td{padding:8px 6px}.jc-delegation-table th:first-child{width:41%}.jc-delegation-table th:nth-child(2){width:24%}}
