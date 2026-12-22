@@ -277,3 +277,24 @@
 
 .jc-home-entry{padding:12px 0 45px;background:#fff}.jc-entry-grid{margin:0;max-width:none;padding:0;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.jc-entry-grid .feature-tile{grid-column:auto;height:240px}.jc-entry-grid .feature-tile__copy{flex-basis:55%;padding:27px 16px 22px 26px}.jc-entry-grid .feature-tile__copy h2{font-size:clamp(23px,2.2vw,35px);margin:7px 0 10px;line-height:1.35}.jc-entry-grid .feature-tile__copy p{font-size:13px;line-height:1.6;margin:0;max-width:95%}.jc-entry-grid .feature-tile__picture{flex-basis:45%}.jc-entry-grid .feature-tile__picture img{width:100%;height:100%;object-fit:cover}.jc-entry-grid .feature-tile__picture img.jc27-feature-mark{object-fit:contain;background:white}.jc-entry-grid .feature-tile--people .feature-tile__copy,.jc-entry-grid .feature-tile--history .feature-tile__copy{flex-basis:55%}.jc-entry-grid .feature-tile--people .feature-tile__picture,.jc-entry-grid .feature-tile--history .feature-tile__picture{flex-basis:45%}
 @media(max-width:768px){.jc-entry-grid{grid-template-columns:1fr}.jc-entry-grid .feature-tile{height:180px}.jc-entry-grid .feature-tile__copy{padding:15px}.jc-entry-grid .feature-tile__copy h2{font-size:22px}.jc-entry-grid .feature-tile__copy p{font-size:11px}}
+
+/* 19:46: restore the approved wide/half-width classic page-entry composition. */
+.jc-classic-grid{margin:20px auto 65px;padding:0 25px;max-width:1600px;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.jc-classic-grid .feature-tile{height:220px;grid-column:auto;background:#f6f4f0;box-shadow:none;border:1px solid #ebe6df}
+.jc-classic-grid .feature-tile__copy{padding:20px 8px 20px 29px;flex-basis:48%}
+.jc-classic-grid .feature-tile__copy h2{font-size:clamp(26px,2.7vw,40px);line-height:1.24;letter-spacing:.015em;margin:7px 0 9px}
+.jc-classic-grid .feature-tile__copy p{font-size:clamp(12px,.98vw,15px);line-height:1.55;max-width:97%;margin:0;color:#494747}
+.jc-classic-grid .feature-tile__picture{flex:1;min-width:0}
+.jc-classic-grid .feature-tile__picture img{display:block;width:100%;height:100%;object-fit:cover}
+.jc-classic-grid .feature-tile__picture img.jc27-feature-mark{object-fit:contain;background:#fff;padding:12px}
+.jc-classic-grid .feature-tile--people,.jc-classic-grid .feature-tile--join,.jc-classic-grid .feature-tile--history{grid-column:1/-1;height:214px}
+.jc-classic-grid .feature-tile--people .feature-tile__copy{flex-basis:31%}
+.jc-classic-grid .feature-tile--join .feature-tile__copy{flex-basis:36%}
+.jc-classic-grid .feature-tile--history .feature-tile__copy{flex-basis:40%}
+.jc-classic-grid .feature-tile--history{background:#eeeae3}
+.jc-classic-grid .feature-tile--people .feature-tile__picture img{object-position:center 51%}
+.jc-classic-grid .feature-tile--join .feature-tile__picture img{object-position:center 55%}
+.jc-classic-grid .feature-tile--history .feature-tile__picture img{object-position:center 52%}
+@media(min-width:1100px){.jc-classic-grid .feature-tile--history .feature-tile__picture{clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}}
+@media(max-width:768px){.jc-classic-grid{padding:0 13px;grid-template-columns:1fr;gap:11px;margin:14px auto 36px}.jc-classic-grid .feature-tile,.jc-classic-grid .feature-tile--people,.jc-classic-grid .feature-tile--join,.jc-classic-grid .feature-tile--history{height:174px;grid-column:auto}.jc-classic-grid .feature-tile__copy,.jc-classic-grid .feature-tile--people .feature-tile__copy,.jc-classic-grid .feature-tile--join .feature-tile__copy,.jc-classic-grid .feature-tile--history .feature-tile__copy{flex-basis:53%;padding:13px 3px 13px 14px}.jc-classic-grid .feature-tile__copy h2{font-size:clamp(18px,5.8vw,26px);margin:5px 0 6px}.jc-classic-grid .feature-tile__eyebrow{gap:7px}.jc-classic-grid .feature-tile__eyebrow em{font-size:23px}.jc-classic-grid .feature-tile__eyebrow span{font-size:8px}.jc-classic-grid .feature-tile__copy p{font-size:11px}.jc-classic-grid .feature-tile__arrow{width:35px;height:35px;font-size:22px}}
+@media(min-width:769px){.jc-classic-grid .feature-tile--people,.jc-classic-grid .feature-tile--join,.jc-classic-grid .feature-tile--history{height:245px}.jc-classic-grid .feature-tile--people .feature-tile__picture img{object-position:center 37%}.jc-classic-grid .feature-tile--join .feature-tile__picture img{object-position:center 46%}.jc-classic-grid .feature-tile--history .feature-tile__picture img{object-position:center 57%}}
