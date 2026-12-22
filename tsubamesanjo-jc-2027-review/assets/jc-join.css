@@ -85,3 +85,25 @@
  .j27-join .j27-price .j27-icon{width:30px;height:30px}
 }
 .j27-join img[src$="jc-join-activity01.webp"]{object-fit:contain;background:#f4f6f9}
+
+/* Two membership routes in one continuous page. */
+.j27-recruit-intro{max-width:960px;font-size:17px;line-height:1.95;margin:12px 0 26px}
+.j27-recruit-intro p{margin:0 0 10px}
+.j27-join .j27-choices a>div{min-height:155px}
+.j27-member-divider{background:#173d64;color:#fff;padding:36px 0 34px;scroll-margin-top:108px}
+.j27-member-divider span{font-size:12px;font-weight:700;letter-spacing:.16em;color:#dceaf3}
+.j27-member-divider h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.3;margin:7px 0;color:#fff}
+.j27-member-divider p{font-size:clamp(15px,2vw,20px);margin:0 0 22px;color:white}
+.j27-member-divider nav{display:flex;gap:10px;flex-wrap:wrap}
+.j27-member-divider nav a{border:1px solid rgba(255,255,255,.65);padding:8px 14px;text-decoration:none;color:white;font-weight:600;font-size:14px}
+.j27-member-divider nav a:hover,.j27-member-divider nav a:focus-visible{background:#fff;color:#173d64}
+.j27-support-divider{background:#134964;border-top:12px solid white}
+.j27-growth{margin-top:34px}.j27-growth h3{margin:0 0 16px;color:#173d64;font-size:24px}
+.j27-growth-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-bottom:30px}
+.j27-growth-flow article{border-top:3px solid #173d64;padding:16px 5px 0;position:relative}
+.j27-growth-flow article:not(:last-child):after{content:'→';position:absolute;right:-14px;top:20px;font-size:19px;color:#173d64;font-weight:700}
+.j27-growth-flow article>span{font-size:12px;letter-spacing:.12em;color:#173d64;font-weight:700}
+.j27-growth-flow h4{font-size:18px;color:#173d64;margin:8px 0}
+.j27-growth-flow p{margin:0;font-size:14px;line-height:1.75}
+.j27-employer-note{border-top:1px solid #b9cbd6;padding-top:18px;margin-top:25px}
+@media(max-width:740px){.j27-recruit-intro{font-size:15px}.j27-join .j27-choices a>div{min-height:0}.j27-member-divider{padding:27px 0;scroll-margin-top:80px}.j27-member-divider nav{gap:7px}.j27-member-divider nav a{font-size:12px;padding:7px 9px}.j27-growth-flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.j27-growth-flow article:nth-child(2):after{display:none}}
