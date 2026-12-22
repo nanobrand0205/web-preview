@@ -55,3 +55,5 @@ let newstag='all';const newsbuttons=$$('[data-news-filter]');newsbuttons.forEach
   });
   update();
 })();
+
+(() => {document.querySelectorAll('[data-topics]').forEach(section=>{const list=section.querySelector('.topic-strip');const buttons=Array.from(section.querySelectorAll('[data-topic-filter]'));buttons.forEach(btn=>btn.addEventListener('click',()=>{buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));list.querySelectorAll('[data-topic-category]').forEach(item=>item.hidden=btn.dataset.topicFilter!=='すべて' && item.dataset.topicCategory!==btn.dataset.topicFilter);list.scrollTo({left:0,behavior:'auto'});}));const scroll=dir=>{const item=list.querySelector('.topic-entry:not([hidden])');if(item) list.scrollBy({left:dir*(item.getBoundingClientRect().width+20),behavior:'smooth'});};section.querySelector('[data-topic-prev]')?.addEventListener('click',()=>scroll(-1));section.querySelector('[data-topic-next]')?.addEventListener('click',()=>scroll(1));});})();
