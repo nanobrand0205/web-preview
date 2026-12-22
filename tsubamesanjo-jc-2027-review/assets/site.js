@@ -5,7 +5,7 @@ const menu=$('[data-mobile-menu]'),nav=$('#mobile-nav');
 if(menu&&nav){const setMenu=open=>{menu.setAttribute('aria-expanded',String(open));nav.hidden=!open;document.body.classList.toggle('menu-open',open)};menu.addEventListener('click',()=>setMenu(nav.hidden));nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)})}
 const overlay=$('#site-search'),openSearch=$$('[data-open-search]'),closeSearch=$('[data-close-search]'),searchInput=$('#global-search-input'),results=$('#global-search-results');
 const index=[
-['TOP','活動・会員・入会・賛助の案内','/'],['燕三条JCについて','団体概要・理念・ビジョン・沿革','/about/'],['沿革・歴史','1965 1966 1997 統合','/about/history/'],['2027年度','理事長 委員会 活動方針','/2027/'],['委員会紹介','年度組織と各委員会の活動','/2027/committees/'],['委員会・活動','過去事業 地域文化 産業 ひとづくり','/activities/'],['三条祭り','2019 大名行列 若衆会 57人','/activities/festival-2019/'],['ASPAC','2026 テストマーケティング 地域産業','/activities/aspac-2026/'],['異業種交流会','2026 セミナー 地域交流','/activities/exchange-2026/'],['8月例会','2026 他のJCへの参加 出向 社業','/activities/august-2026/'],['メンバー','会員紹介 業種','/members/'],['入会案内','正会員 年会費 入会金 条件','/join/'],['社員参加','経営者 社員の参加 外部経験','/join/#employer'],['企業・団体','協働 賛助会員 支援','/partners/'],['賛助会員','支援 制度 口数 金額','/partners/supporters/'],['お知らせ','イベント 事業報告','/news/'],['お問い合わせ','連絡先 窓口 相談','/contact/']];
+['TOP','活動・会員・入会・賛助の案内','/'],['燕三条JCについて','団体概要・理念・ビジョン・沿革','/about/'],['沿革・歴史','1965 1966 1997 統合','/about/history/'],['2027年度活動内容','理事長 委員会 基本方針','/2027/'],['委員会紹介','年度組織と各委員会の活動','/2027/committees/'],['委員会・活動','過去事業 地域文化 産業 ひとづくり','/activities/'],['三条祭り','2019 大名行列 若衆会 57人','/activities/festival-2019/'],['ASPAC','2026 テストマーケティング 地域産業','/activities/aspac-2026/'],['異業種交流会','2026 セミナー 地域交流','/activities/exchange-2026/'],['8月例会','2026 他のJCへの参加 出向 社業','/activities/august-2026/'],['メンバー','会員紹介 業種','/members/'],['入会案内','正会員 年会費 入会金 条件','/join/'],['社員参加','経営者 社員の参加 外部経験','/join/#employer'],['企業・団体','協働 賛助会員 支援','/partners/'],['賛助会員','支援 制度 口数 金額','/partners/supporters/'],['トピックス','イベント 事業報告','/news/'],['お問い合わせ','連絡先 窓口 相談','/contact/']];
 function relative(route){let p=location.pathname;let parts=p.split('/').filter(Boolean);if(!p.endsWith('/'))parts.pop();let depth=0; // find current site root from location path by stripping route-depth
 let current=document.body.dataset.page||'/';depth=current==='/'?0:current.split('/').filter(Boolean).length;let rel='../'.repeat(depth);if(route==='/')return rel+'index.html';return rel+route.split('#')[0].replace(/^\//,'')+'index.html'+(route.includes('#')?'#'+route.split('#')[1]:'')}
 let previousFocus=null;
@@ -51,7 +51,7 @@ let newstag='all';const newsbuttons=$$('[data-news-filter]');newsbuttons.forEach
     status.hidden = false;
     status.textContent = picker.value === 'general'
       ? 'ご相談の種類を選んでください。'
-      : 'ご相談の種類：' + picker.options[picker.selectedIndex].text + '。この画面からは送信されません。事務局へ連絡するには公式窓口をご利用ください。';
+      : 'ご相談の種類：' + picker.options[picker.selectedIndex].text + '。この画面からは送信されません。事務局へ連絡するには事務局の電話・メールをご利用ください。';
   });
   update();
 })();

@@ -1,0 +1,62 @@
+/* 2027 member directory / annual organization. Shared header styles unchanged. */
+.jc-members-hero{background:#f7f5ef;display:grid;grid-template-columns:1fr minmax(0,47%);min-height:320px;align-items:stretch;padding:0}
+.jc-members-hero .inner-hero__content{margin-left:max(5vw,calc((100vw - 1140px)/2));margin-right:2vw;align-self:center;width:auto;padding:36px 0;z-index:1}
+.jc-members-hero-photo{width:100%;height:100%;object-fit:cover;min-height:320px;display:block}
+.jc-members-intro,.jc-member-cta{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6vw;margin-bottom:3rem}
+.jc-members-intro img,.jc-member-cta img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:0}
+.jc-members-intro .lead-text{font-size:clamp(46px,7vw,96px);font-weight:800;color:#173d64;margin:0;letter-spacing:-.04em;line-height:1.15}
+.jc-members-intro .lead-text span{font-size:.37em;letter-spacing:0;margin-left:.15em;}
+.jc-members-intro p:last-child{font-size:17px;line-height:1.9;max-width:38em}
+.jc-directory-jump{display:flex;gap:0;flex-wrap:wrap;margin:0 0 38px;padding:0;border-top:1px solid #b7c4cc;border-bottom:1px solid #b7c4cc}
+.jc-directory-jump a{display:flex;gap:8px;align-items:center;padding:12px 16px;border-right:1px solid #d5dce1;font-weight:600;color:#173d64;text-decoration:none}
+.jc-directory-jump small{font-size:12px;color:#566}
+.jc-directory-jump a:hover{background:#f0f3f8}
+.jc-directory-group{margin:0 0 42px;scroll-margin-top:120px}
+.jc-directory-title{display:flex;align-items:baseline;gap:18px;border-bottom:3px solid #244e72;padding:0 0 8px;margin:0 0 12px}
+.jc-directory-title h3{font-size:clamp(20px,2.8vw,28px);margin:0;color:#173d64}
+.jc-directory-title span{font-size:14px;color:#556570}
+.jc-member-table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;background:#fff}
+.jc-member-table thead{background:#ebf0f4}
+.jc-member-table th,.jc-member-table td{padding:13px 16px;vertical-align:middle;border-bottom:1px solid #d4dfe5;word-break:normal;overflow-wrap:anywhere}
+.jc-member-table th{font-size:14px;text-align:left}
+.jc-member-table tr>th:first-child{width:25%}
+.jc-member-table th:nth-child(2){width:40%}
+.jc-member-table td a{color:#164a75;text-underline-offset:.22em;font-weight:600;}
+.jc-member-table td a:hover{text-decoration-thickness:2px}
+.jc-member-table tr:nth-child(even){background:#f8f9fa}
+.jc-member-table tr:hover{background:#eef3f6}
+.jc-person-portrait{display:block;object-fit:cover;aspect-ratio:2/3;max-width:100%;height:auto;box-model:border-box}
+.jc27-chair .jc-chair-portrait{max-width:330px;border-radius:0;width:100%;height:auto}
+.jc-org-officers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:0 0 50px}
+.jc-org-officer{border-bottom:2px solid #214666;padding-bottom:16px;min-width:0}
+.jc-org-officer .jc-person-portrait{width:100%;max-height:280px;object-position:center 25%}
+.jc-org-officer span,.jc-statement-profile .eyebrow{display:block;color:#466582;font-weight:600;font-size:14px;margin-top:12px}
+.jc-org-officer h3{font-size:clamp(18px,2vw,25px);margin:.3rem 0}
+.jc-org-officer p{font-size:14px;margin:0;line-height:1.5}
+.jc-org-board{margin:30px 0 20px;color:#1d3348;isolation:isolate}
+.jc-org-level{position:relative;display:flex;justify-content:center;margin:0 auto 26px}
+.jc-org-level:after{content:'';position:absolute;top:100%;height:26px;width:1px;background:#90a8b8;left:50%}
+.jc-org-box{max-width:260px;min-width:190px;padding:12px 22px;border:1px solid #9fb5c8;text-align:center;background:#f2f6f8;font-weight:700}
+.jc-org-box small,.jc-org-box strong{display:block;font-size:14px}
+.jc-org-leader{background:#173d64;color:#fff;border-color:#173d64}
+.jc-org-aside{position:absolute;left:calc(50% + 150px);top:0;border:1px solid #a8bbc8;padding:9px 18px;line-height:1.55;text-align:left;font-size:14px;background:#fff;white-space:normal;max-width:215px}
+.jc-org-aside strong{display:block}
+.jc-org-aside:before{content:'';background:#90a8b8;position:absolute;right:100%;width:55px;height:1px;top:50%}
+.jc-org-stems{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;border-top:1px solid #90a8b8;padding-top:19px}
+.jc-org-branch{min-width:0;position:relative;background:#fff;border:1px solid #a8bbc8;text-align:left;align-self:stretch}
+.jc-org-branch:before{content:'';position:absolute;left:50%;bottom:100%;height:20px;width:1px;background:#90a8b8}
+.jc-org-superior{font-size:12px;padding:11px 8px;background:#e5edf3;color:#214666;line-height:1.6;text-align:center;overflow-wrap:anywhere}
+.jc-org-branch h3{color:#173d64;margin:0;padding:12px 8px;font-size:clamp(13px,1.4vw,17px);border-bottom:1px solid #b0c4d6;line-height:1.4;text-align:center}
+.jc-org-branch dl{margin:0;padding:0 10px 10px}
+.jc-org-datum{padding:10px 0;border-bottom:1px solid #dae1e6;overflow-wrap:anywhere}
+.jc-org-datum dt{font-weight:700;color:#48617a;font-size:12px}
+.jc-org-datum dd{margin:3px 0 0;font-size:13px;line-height:1.75;color:#202d3c}
+.jc-org-caption{font-size:14px;text-align:center;color:#435b70}
+.jc-committee-more{text-align:center;margin:25px 0}
+.jc-statement-profile{display:grid;grid-template-columns:minmax(130px,210px) 1fr;gap:clamp(20px,4vw,50px);padding:28px 0;border-bottom:1px solid #c6d2db;align-items:start}
+.jc-statement-profile .jc-person-portrait{width:100%;max-width:210px}
+.jc-statement-profile h3{font-size:clamp(21px,3vw,32px);margin:5px 0}
+.jc-statement-profile .jc-statement-area{margin:0 0 16px;font-weight:600;color:#3b5063}
+.jc-statement-profile .jc27-details{margin-top:12px}
+@media(max-width:850px){.jc-org-stems{grid-template-columns:repeat(2,minmax(0,1fr));border-top:0;padding-top:0}.jc-org-branch:before{display:none}.jc-org-branch h3{font-size:17px}.jc-org-superior{font-size:14px}.jc-org-datum dd{font-size:14px}}
+@media(max-width:620px){.jc-members-hero{grid-template-columns:1fr;min-height:0}.jc-members-hero .inner-hero__content{margin:0 5vw;padding:32px 0}.jc-members-hero-photo{min-height:0;height:180px}.jc-members-intro,.jc-member-cta{grid-template-columns:1fr;gap:18px}.jc-directory-jump a{padding:10px 9px;font-size:12px}.jc-member-table th,.jc-member-table td{font-size:12px;padding:9px 5px;line-height:1.45}.jc-member-table tr>th:first-child{width:27%}.jc-member-table th:nth-child(2){width:43%}.jc-member-table td a{font-weight:500}.jc-org-officers{grid-template-columns:1fr 1fr;gap:18px}.jc-org-officer .jc-person-portrait{max-height:230px}.jc-org-level{margin-bottom:20px;display:grid;justify-items:center;gap:12px}.jc-org-level:after{height:20px}.jc-org-aside{position:relative;left:auto;top:auto;text-align:center;width:100%;max-width:240px}.jc-org-aside:before{display:none}.jc-org-stems{grid-template-columns:1fr}.jc-org-superior{padding:10px}.jc-org-branch dl{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.jc-org-datum:last-child{grid-column:1/-1}.jc-statement-profile{grid-template-columns:100px 1fr;gap:14px;padding:24px 0}.jc-statement-profile .jc27-details{margin-left:-114px;margin-top:24px}.jc-statement-profile .jc27-details:not([open]){margin-left:0}.jc-statement-profile .jc-statement-area{font-size:13px}.jc27-chair .jc-chair-portrait{max-width:240px}}
