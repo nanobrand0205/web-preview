@@ -1,0 +1,10 @@
+
+body[data-product-photo-review] .a25-immersive-hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding:42px 0 0;background:#fff;color:#17241e}
+body[data-product-photo-review] .a25-hero-content{order:1;color:#17241e;padding:0 0 28px}
+body[data-product-photo-review] .a25-hero-content h1,body[data-product-photo-review] .a25-hero-content p,body[data-product-photo-review] .a25-hero-content .a25-eyebrow{color:#17241e;text-shadow:none}
+body[data-product-photo-review] .a25-hero-shade{display:none}
+body[data-product-photo-review] .a25-hero-gallery{order:2;position:relative;inset:auto;z-index:auto;width:100%;height:clamp(200px,25vw,420px);grid-template-columns:repeat(3,minmax(0,1fr));background:#eff5f0;gap:12px;padding:16px 4%;box-sizing:border-box}
+body[data-product-photo-review] .a25-hero-gallery .a25-hero-gallery-item{display:block;object-fit:contain;filter:none;opacity:1;mix-blend-mode:multiply}
+body[data-product-photo-review] .a25-hero-actions a{color:#114738;border-color:#114738}
+body[data-product-photo-review] .a28-model-visual img{width:100%;height:100%;max-height:290px;object-fit:contain;padding:10px;box-sizing:border-box}
+@media(max-width:680px){body[data-product-photo-review] .a25-immersive-hero{padding-top:28px}body[data-product-photo-review] .a25-hero-gallery{height:170px;padding:8px;gap:5px}}
