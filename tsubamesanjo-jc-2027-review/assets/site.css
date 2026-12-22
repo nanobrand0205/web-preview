@@ -106,3 +106,5 @@
 @media(max-width:360px){header.site-header .site-logo .jc26-photo{width:26vw}.site-header .site-logo{gap:6px}.site-header .mobile-menu-button{padding-inline:8px}}
 
 .preview-disclaimer{padding:5px 12px;margin:0;text-align:center;background:#f3f5f6;color:#38505c;font-size:12px;line-height:1.4}.site-header .jc26-logo-text{font-size:clamp(15px,2.1vw,23px);font-weight:700;color:#203948}.feature-tile__picture .jc26-photo{width:100%;height:100%;object-fit:cover}
+
+.site-header .jc-official-head{display:block;width:clamp(154px,17vw,214px);height:auto;max-width:100%;object-fit:contain}.site-footer .jc-official-foot{display:block;width:140px;height:auto;max-height:none;margin:0 0 10px}.desktop-nav .nav-join{white-space:nowrap}@media(max-width:640px){.site-header .jc-official-head{width:clamp(135px,45vw,185px)}}
