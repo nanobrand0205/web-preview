@@ -31,7 +31,7 @@ let newstag='all';const newsbuttons=$$('[data-news-filter]');newsbuttons.forEach
   const submit = panel.querySelector('[data-sample-submit]');
   if (!picker || !guide || !status || !body || !submit) return;
   const copy = {
-    general: '相談の種類を選ぶと、事務局に伝えるとよい内容が表示されます。',
+    general: 'お問い合わせの種類を選んでください。',
     join: '入会条件や活動内容、手続きについて確認したいことをお伝えください。',
     employee: '参加を検討している社員の人数や、経験してほしいこと、活動時間や費用のご質問をお伝えください。',
     support: '関心のある地域活動や、賛助会員制度について確認したい条件をお伝えください。',
@@ -40,7 +40,7 @@ let newstag='all';const newsbuttons=$$('[data-news-filter]');newsbuttons.forEach
     other: 'お問い合わせ内容をお伝えください。'
   };
   const urlValue = new URLSearchParams(window.location.search).get('purpose');
-  const aliases = {employee:'join',collab:'event'};
+  const aliases = {employee:'join',collab:'collab'};
   const selectedPurpose = aliases[urlValue] || urlValue;
   if (Array.from(picker.options).some(o=>o.value===selectedPurpose)) picker.value = selectedPurpose;
   const update = () => {
@@ -94,5 +94,5 @@ let newstag='all';const newsbuttons=$$('[data-news-filter]');newsbuttons.forEach
 
 })();
 
-(()=>{const tabs=[...document.querySelectorAll('[data-membership-switch]')];const target=document.getElementById('supporters');if(!tabs.length||!target)return;let pending=false;function update(){pending=false;const current=target.getBoundingClientRect().top<=100?'support':'regular';tabs.forEach(a=>a.setAttribute('aria-current',String(a.dataset.membershipSwitch===current)))}window.addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(update)}},{passive:true});tabs.forEach(a=>a.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-current',String(x===a)))}));update()})();
+(()=>{const tabs=[...document.querySelectorAll('[data-membership-switch]')];const target=document.getElementById('supporters');const bar=document.querySelector('.j27-sticky-switch');if(!tabs.length||!target||!bar)return;let pending=false,lockUntil=0;const setActive=current=>tabs.forEach(a=>a.setAttribute('aria-current',String(a.dataset.membershipSwitch===current)));function update(){pending=false;if(Date.now()<lockUntil)return;const current=target.getBoundingClientRect().top<=bar.getBoundingClientRect().bottom+65?'support':'regular';setActive(current)}function choose(current){lockUntil=Date.now()+1800;setActive(current);setTimeout(update,1850)}window.addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(update)}},{passive:true});tabs.forEach(a=>a.addEventListener('click',()=>choose(a.dataset.membershipSwitch)));window.addEventListener('hashchange',()=>{if(location.hash==='#supporters')choose('support');else if(location.hash==='#regular-part')choose('regular')});if(location.hash==='#supporters')choose('support');else update()})();
 (()=>{const entries=[...document.querySelectorAll('[data-archive-thumb][data-thumb-file]')];if(!entries.length)return;const root=document.body.dataset.page==='/'?'news/':'',cache=new Map();function load(el){const file=el.dataset.thumbFile;if(!cache.has(file))cache.set(file,fetch(root+file).then(r=>r.ok?r.json():{}).catch(()=>({})));cache.get(file).then(m=>{const imgData=m[el.dataset.archiveThumb];if(!imgData)return;const img=document.createElement('img');img.src='data:image/webp;base64,'+imgData;img.alt='';img.loading='lazy';img.decoding='async';el.replaceWith(img)})}if('IntersectionObserver'in window){const observer=new IntersectionObserver(items=>items.forEach(i=>{if(i.isIntersecting){observer.unobserve(i.target);load(i.target)}}),{rootMargin:'200px'});entries.forEach(e=>observer.observe(e))}else entries.forEach(load)})();
