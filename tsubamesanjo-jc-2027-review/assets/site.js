@@ -5,7 +5,7 @@ const menu=$('[data-mobile-menu]'),nav=$('#mobile-nav');
 if(menu&&nav){const setMenu=open=>{menu.setAttribute('aria-expanded',String(open));nav.hidden=!open;document.body.classList.toggle('menu-open',open)};menu.addEventListener('click',()=>setMenu(nav.hidden));nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)})}
 const overlay=$('#site-search'),openSearch=$$('[data-open-search]'),closeSearch=$('[data-close-search]'),searchInput=$('#global-search-input'),results=$('#global-search-results');
 const index=[
-['TOP','活動・会員・入会・賛助の案内','/'],['燕三条JCについて','団体概要・理念・ビジョン・沿革','/about/'],['沿革・歴史','1965 1966 1997 統合','/about/history/'],['2027年度活動内容','理事長 委員会 基本方針','/2027/'],['委員会紹介','年度組織と各委員会の活動','/2027/committees/'],['委員会・活動','過去事業 地域文化 産業 ひとづくり','/activities/'],['三条祭り','大名行列 若衆会 まちづくり','/activities/#community'],['ASPAC','2026 テストマーケティング 地域産業','/activities/#community'],['異業種交流会','2026 セミナー 地域交流','/activities/#growth'],['会員の成長','例会 交流 出向 学び','/activities/#growth'],['メンバー','会員紹介 業種','/members/'],['入会案内','正会員 年会費 入会金 条件','/join/'],['正会員として得られる経験','経営者 会社員 仕事 学び 交流','/join/#regular-membership'],['企業・団体','協働 賛助会員 支援','/partners/'],['賛助会員','支援 制度 口数 金額','/partners/supporters/'],['トピックス','イベント 事業報告','/news/'],['お問い合わせ','連絡先 窓口 相談','/contact/']];
+['TOP','活動・会員・入会・賛助の案内','/'],['燕三条JCについて','団体概要・理念・ビジョン・沿革','/about/'],['沿革・歴史','1965 1966 1997 統合','/about/history/'],['JC運動の歴史','国際青年会議所 日本青年会議所 歴史','/about/network/'],['2027年度活動内容','理事長 委員会 基本方針','/2027/'],['役員所感・委員会方針','年度組織と各委員会の活動','/2027/#organization'],['委員会・活動','過去事業 地域文化 産業 ひとづくり','/activities/'],['三条祭り','大名行列 若衆会 まちづくり','/activities/#community'],['ASPAC','2026 テストマーケティング 地域産業','/activities/#community'],['異業種交流会','2026 セミナー 地域交流','/activities/#growth'],['会員の成長','例会 交流 出向 学び','/activities/#growth'],['メンバー','会員紹介 業種','/members/'],['入会案内','正会員 年会費 入会金 条件','/join/'],['正会員として得られる経験','経営者 会社員 仕事 学び 交流','/join/#regular-membership'],['賛助会員','支援 制度 口数 金額','/join/#supporters'],['トピックス','イベント 事業報告','/news/'],['お問い合わせ','連絡先 窓口 相談','/contact/']];
 function relative(route){let p=location.pathname;let parts=p.split('/').filter(Boolean);if(!p.endsWith('/'))parts.pop();let depth=0; // find current site root from location path by stripping route-depth
 let current=document.body.dataset.page||'/';depth=current==='/'?0:current.split('/').filter(Boolean).length;let rel='../'.repeat(depth);if(route==='/')return rel+'index.html';return rel+route.split('#')[0].replace(/^\//,'')+'index.html'+(route.includes('#')?'#'+route.split('#')[1]:'')}
 let previousFocus=null;
@@ -35,12 +35,11 @@ let newstag='all';const newsbuttons=$$('[data-news-filter]');newsbuttons.forEach
     join: '入会条件や活動内容、手続きについて確認したいことをお伝えください。',
     employee: '参加を検討している社員の人数や、経験してほしいこと、活動時間や費用のご質問をお伝えください。',
     support: '関心のある地域活動や、賛助会員制度について確認したい条件をお伝えください。',
-    collab: '一緒に取り組みたい事業や、提供できる技術・会場などをお伝えください。',
     event: '事業名や日程、事業についてのご質問をお伝えください。',
     other: 'お問い合わせ内容をお伝えください。'
   };
   const urlValue = new URLSearchParams(window.location.search).get('purpose');
-  const aliases = {employee:'join',collab:'collab'};
+  const aliases = {employee:'join',collab:'event'};
   const selectedPurpose = aliases[urlValue] || urlValue;
   if (Array.from(picker.options).some(o=>o.value===selectedPurpose)) picker.value = selectedPurpose;
   const update = () => {
@@ -54,7 +53,7 @@ let newstag='all';const newsbuttons=$$('[data-news-filter]');newsbuttons.forEach
     status.hidden = false;
     status.textContent = picker.value === 'general'
       ? 'お問い合わせの種類を選んでください。'
-      : 'お問い合わせの種類：' + picker.options[picker.selectedIndex].text + '。この画面からは送信されません。事務局へ連絡するには事務局の電話・メールをご利用ください。';
+      : 'お問い合わせの種類：' + picker.options[picker.selectedIndex].text + '。入力内容をご確認ください。';
   });
   update();
 })();
