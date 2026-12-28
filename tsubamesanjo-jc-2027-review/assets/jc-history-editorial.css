@@ -1,0 +1,31 @@
+/* JC history only: editorial archival layout, authentic images/documents. */
+.jc-history-origins-list{margin:34px 0 45px;border-top:1px solid #d6d9da}
+.jc-history-origins-list>div{display:grid;grid-template-columns:110px 1fr;gap:25px;padding:17px 0;border-bottom:1px solid #d6d9da;align-items:baseline}
+.jc-history-origins-list dt{font:800 26px/1.2 Arial,sans-serif;color:#06336C}
+.jc-history-origins-list dd{margin:0;font-weight:700;color:#142943}
+.jc-history-origins-list small{display:block;font-size:13px;font-weight:400;margin-top:3px}
+.jc-history-editorial>article{grid-template-columns:minmax(105px,14%) minmax(0,1fr) minmax(0,36%);gap:28px;align-items:start;padding:29px 0}
+.jc-history-editorial time{color:#06336C}
+.jc-history-editorial time small{display:block;font:700 13px/1.5 sans-serif;color:#142943;border-top:3px solid #F1C783;margin-top:10px;padding-top:8px;letter-spacing:.02em}
+.jc-history-editorial .jc-history-milestone{border-top:2px solid #F1C783;margin-top:-1px;padding-top:34px;padding-bottom:34px}
+.jc-history-editorial .jc-story-figure{margin:0}
+.jc-history-editorial .jc-story-figure img{width:100%;height:auto;max-height:360px;aspect-ratio:auto;object-fit:contain;background:#F6F3EE}
+.jc-history-editorial .jc-history-document img{max-height:390px}
+.jc-history-editorial figcaption{display:block;font-size:12px;line-height:1.65;color:#475569;margin:8px 0 0}
+.jc-history-editorial figcaption a{display:block;font-size:11px;color:#06336C;text-decoration:underline}
+.jc-history-editorial .jc-history-copy:last-child{grid-column:2/-1}
+.jc-history-editorial .jc-history-milestone .jc-history-copy h3{color:#071431}
+@media(max-width:720px){
+ .jc-history-origins-list>div{grid-template-columns:74px 1fr;gap:12px}
+ .jc-history-editorial>article{grid-template-columns:1fr;gap:12px;padding:25px 0}
+ .jc-history-editorial .jc-history-copy:last-child{grid-column:auto}
+ .jc-history-editorial time{font-size:36px}
+ .jc-history-editorial time small{display:inline-block;border-top:0;border-bottom:3px solid #F1C783;padding:0 0 3px;margin:0 0 0 12px;font-size:13px;vertical-align:middle}
+ .jc-history-editorial .jc-story-figure img{max-height:360px;height:auto;aspect-ratio:auto}
+ #officers .jc-roster-table{overflow-x:visible}
+ #officers .jc-roster-table table{width:100%;table-layout:fixed}
+ #officers .jc-roster-table th:first-child{width:18%}
+ #officers .jc-roster-table th:nth-child(2),#officers .jc-roster-table th:nth-child(3){width:41%}
+ #officers .jc-roster-table th,#officers .jc-roster-table td{white-space:nowrap;overflow-wrap:normal;padding:10px 5px;font-size:13px}
+ #officers .jc-roster-table tbody th{font-size:14px}
+}
