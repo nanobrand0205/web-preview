@@ -25,7 +25,8 @@
  #officers .jc-roster-table{overflow-x:visible}
  #officers .jc-roster-table table{width:100%;table-layout:fixed}
  #officers .jc-roster-table th:first-child{width:18%}
- #officers .jc-roster-table th:nth-child(2),#officers .jc-roster-table th:nth-child(3){width:41%}
+ #officers .jc-roster-table th:nth-child(2){width:37%}
+ #officers .jc-roster-table th:nth-child(3){width:45%}
  #officers .jc-roster-table th,#officers .jc-roster-table td{white-space:nowrap;overflow-wrap:normal;padding:10px 5px;font-size:13px}
  #officers .jc-roster-table tbody th{font-size:14px}
 }
