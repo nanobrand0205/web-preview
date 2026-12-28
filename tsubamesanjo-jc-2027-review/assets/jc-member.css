@@ -1,19 +1,19 @@
 /* 2027 member directory / annual organization. Shared header styles unchanged. */
-.jc-members-hero{background:#f7f5ef;display:grid;grid-template-columns:1fr minmax(0,47%);min-height:320px;align-items:stretch;padding:0}
+.jc-members-hero{background:#f6f3ee;display:grid;grid-template-columns:1fr minmax(0,47%);min-height:320px;align-items:stretch;padding:0}
 .jc-members-hero .inner-hero__content{margin-left:max(5vw,calc((100vw - 1140px)/2));margin-right:2vw;align-self:center;width:auto;padding:36px 0;z-index:1}
 .jc-members-hero-photo{width:100%;height:100%;object-fit:cover;min-height:320px;display:block}
 .jc-members-intro,.jc-member-cta{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6vw;margin-bottom:3rem}
 .jc-members-intro img,.jc-member-cta img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-radius:0}
-.jc-members-intro .lead-text{font-size:clamp(46px,7vw,96px);font-weight:800;color:#173d64;margin:0;letter-spacing:-.04em;line-height:1.15}
+.jc-members-intro .lead-text{font-size:clamp(46px,7vw,96px);font-weight:800;color:#06336c;margin:0;letter-spacing:-.04em;line-height:1.15}
 .jc-members-intro .lead-text span{font-size:.37em;letter-spacing:0;margin-left:.15em;}
 .jc-members-intro p:last-child{font-size:17px;line-height:1.9;max-width:38em}
 .jc-directory-jump{display:flex;gap:0;flex-wrap:wrap;margin:0 0 38px;padding:0;border-top:1px solid #b7c4cc;border-bottom:1px solid #b7c4cc}
-.jc-directory-jump a{display:flex;gap:8px;align-items:center;padding:12px 16px;border-right:1px solid #d5dce1;font-weight:600;color:#173d64;text-decoration:none}
+.jc-directory-jump a{display:flex;gap:8px;align-items:center;padding:12px 16px;border-right:1px solid #d5dce1;font-weight:600;color:#06336c;text-decoration:none}
 .jc-directory-jump small{font-size:12px;color:#566}
 .jc-directory-jump a:hover{background:#f0f3f8}
 .jc-directory-group{margin:0 0 42px;scroll-margin-top:120px}
 .jc-directory-title{display:flex;align-items:baseline;gap:18px;border-bottom:3px solid #244e72;padding:0 0 8px;margin:0 0 12px}
-.jc-directory-title h3{font-size:clamp(20px,2.8vw,28px);margin:0;color:#173d64}
+.jc-directory-title h3{font-size:clamp(20px,2.8vw,28px);margin:0;color:#06336c}
 .jc-directory-title span{font-size:14px;color:#556570}
 .jc-member-table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;background:#fff}
 .jc-member-table thead{background:#ebf0f4}
@@ -38,7 +38,7 @@
 .jc-org-level:after{content:'';position:absolute;top:100%;height:26px;width:1px;background:#90a8b8;left:50%}
 .jc-org-box{max-width:260px;min-width:190px;padding:12px 22px;border:1px solid #9fb5c8;text-align:center;background:#f2f6f8;font-weight:700}
 .jc-org-box small,.jc-org-box strong{display:block;font-size:14px}
-.jc-org-leader{background:#173d64;color:#fff;border-color:#173d64}
+.jc-org-leader{background:#06336c;color:#fff;border-color:#06336c}
 .jc-org-aside{position:absolute;left:calc(50% + 150px);top:0;border:1px solid #a8bbc8;padding:9px 18px;line-height:1.55;text-align:left;font-size:14px;background:#fff;white-space:normal;max-width:215px}
 .jc-org-aside strong{display:block}
 .jc-org-aside:before{content:'';background:#90a8b8;position:absolute;right:100%;width:55px;height:1px;top:50%}
@@ -46,7 +46,7 @@
 .jc-org-branch{min-width:0;position:relative;background:#fff;border:1px solid #a8bbc8;text-align:left;align-self:stretch}
 .jc-org-branch:before{content:'';position:absolute;left:50%;bottom:100%;height:20px;width:1px;background:#90a8b8}
 .jc-org-superior{font-size:12px;padding:11px 8px;background:#e5edf3;color:#214666;line-height:1.6;text-align:center;overflow-wrap:anywhere}
-.jc-org-branch h3{color:#173d64;margin:0;padding:12px 8px;font-size:clamp(13px,1.4vw,17px);border-bottom:1px solid #b0c4d6;line-height:1.4;text-align:center}
+.jc-org-branch h3{color:#06336c;margin:0;padding:12px 8px;font-size:clamp(13px,1.4vw,17px);border-bottom:1px solid #b0c4d6;line-height:1.4;text-align:center}
 .jc-org-branch dl{margin:0;padding:0 10px 10px}
 .jc-org-datum{padding:10px 0;border-bottom:1px solid #dae1e6;overflow-wrap:anywhere}
 .jc-org-datum dt{font-weight:700;color:#48617a;font-size:12px}
@@ -62,12 +62,14 @@
 @media(max-width:620px){.jc-members-hero{grid-template-columns:1fr;min-height:0}.jc-members-hero .inner-hero__content{margin:0 5vw;padding:32px 0}.jc-members-hero-photo{min-height:0;height:180px}.jc-members-intro,.jc-member-cta{grid-template-columns:1fr;gap:18px}.jc-directory-jump a{padding:10px 9px;font-size:12px}.jc-member-table th,.jc-member-table td{font-size:12px;padding:9px 5px;line-height:1.45}.jc-member-table tr>th:first-child{width:27%}.jc-member-table th:nth-child(2){width:43%}.jc-member-table td a{font-weight:500}.jc-org-officers{grid-template-columns:1fr 1fr;gap:18px}.jc-org-officer .jc-person-portrait{max-height:230px}.jc-org-level{margin-bottom:20px;display:grid;justify-items:center;gap:12px}.jc-org-level:after{height:20px}.jc-org-aside{position:relative;left:auto;top:auto;text-align:center;width:100%;max-width:240px}.jc-org-aside:before{display:none}.jc-org-stems{grid-template-columns:1fr}.jc-org-superior{padding:10px}.jc-org-branch dl{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.jc-org-datum:last-child{grid-column:1/-1}.jc-statement-profile{grid-template-columns:100px 1fr;gap:14px;padding:24px 0}.jc-statement-profile .jc27-details{margin-left:-114px;margin-top:24px}.jc-statement-profile .jc27-details:not([open]){margin-left:0}.jc-statement-profile .jc-statement-area{font-size:13px}.jc27-chair .jc-chair-portrait{max-width:240px}}
 
 /* Directory introduction and a visible action, without a membership total. */
-.jc-members-message{font-size:clamp(24px,3.2vw,39px);color:#173d64;letter-spacing:.025em;line-height:1.5;margin:0 0 20px;font-weight:700}
+.jc-members-message{font-size:clamp(24px,3.2vw,39px);color:#06336c;letter-spacing:.025em;line-height:1.5;margin:0 0 20px;font-weight:700}
 .jc-members-intro p:last-child{font-size:16px;line-height:1.9;margin:0}
-.jc-member-cta .jc-members-join-button{display:flex;justify-content:space-between;align-items:center;gap:18px;background:#173d64;color:#fff;font-size:17px;font-weight:700;padding:18px 22px;width:100%;max-width:380px;min-height:62px;text-decoration:none;border:2px solid #173d64;transition:background .2s,color .2s}
-.jc-members-join-button span{font-size:22px;line-height:1}.jc-member-cta .jc-members-join-button:hover,.jc-member-cta .jc-members-join-button:focus-visible{background:#fff;color:#173d64}
+.jc-member-cta .jc-members-join-button{display:flex;justify-content:space-between;align-items:center;gap:18px;background:#06336c;color:#fff;font-size:17px;font-weight:700;padding:18px 22px;width:100%;max-width:380px;min-height:62px;text-decoration:none;border:2px solid #06336c;transition:background .2s,color .2s}
+.jc-members-join-button span{font-size:22px;line-height:1}.jc-member-cta .jc-members-join-button:hover,.jc-member-cta .jc-members-join-button:focus-visible{background:#fff;color:#06336c}
 .jc-member-table td a.jc-company-profile{white-space:nowrap;font-size:11px;display:inline-block;margin-left:5px;color:#365e78;text-decoration:underline}
 @media(max-width:620px){.jc-members-message{font-size:24px;margin-bottom:12px}.jc-members-intro p:last-child{font-size:15px}.jc-member-cta .jc-members-join-button{max-width:none;padding:15px 16px;font-size:16px}.jc-member-table td a.jc-company-profile{margin-left:0;display:block;margin-top:3px}}
 
 /* Four clear responsibility groups. */
-.jc-org-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;position:relative;border-top:1px solid #9fb5c8;padding-top:20px}.jc-org-group{background:#fff;border:1px solid #9fb5c8;border-radius:10px;overflow:hidden;min-width:0}.jc-org-group-head{display:flex;gap:16px;align-items:center;padding:16px 20px;background:#eef4f8;color:#173d64;border-bottom:1px solid #d1dce5}.jc-org-group-head img{width:64px;height:82px;object-fit:cover;border-radius:4px;flex:none}.jc-org-group-head small{font-weight:700;font-size:12px;color:#526c80}.jc-org-group-head h3{margin:2px 0 4px;font-size:clamp(18px,2.3vw,24px);line-height:1.3}.jc-org-group-head p{margin:0;font-size:13px}.jc-org-area{display:inline-block;font-size:12px;font-weight:700;margin-top:5px;color:#173d64}.jc-org-group-committees{padding:6px 18px 10px}.jc-org-committee{padding:13px 0;border-bottom:1px solid #d1dce5}.jc-org-committee h4{font-size:16px;color:#173d64;margin:0 0 7px}.jc-org-committee details summary{font-weight:700;font-size:13px;cursor:pointer;color:#355d7a}.jc-org-committee dl{margin:6px 0 0}.jc-org-detail-link{display:inline-flex;margin-top:8px;padding:8px 12px;border:1px solid #173d64;border-radius:5px;font-size:13px;font-weight:700;color:#173d64;text-decoration:none}.jc-org-detail-link:hover{background:#173d64;color:white}.jc-officer-link{margin:0 18px 16px}.jc-president-greeting{min-height:100px;padding:20px;border:1px dashed #8398ad;border-radius:8px;color:#526c80;background:rgba(255,255,255,.6)}.jc-president-greeting p{font-weight:700;margin:0 0 5px}.jc-president-policy{margin:28px 0 10px;padding:20px 0 0;border-top:1px solid #b7cada}.jc-president-policy h3{margin:8px 0}.jc-org-group,.jc-statement-profile,.jc27-committee-list article{scroll-margin-top:24px}@media(max-width:700px){.jc-org-groups{grid-template-columns:1fr;gap:12px}.jc-org-group-head{padding:13px}.jc-org-group-head img{width:55px;height:72px}}
+.jc-org-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;position:relative;border-top:1px solid #9fb5c8;padding-top:20px}.jc-org-group{background:#fff;border:1px solid #9fb5c8;border-radius:10px;overflow:hidden;min-width:0}.jc-org-group-head{display:flex;gap:16px;align-items:center;padding:16px 20px;background:#eef4f8;color:#06336c;border-bottom:1px solid #d1dce5}.jc-org-group-head img{width:64px;height:82px;object-fit:cover;border-radius:4px;flex:none}.jc-org-group-head small{font-weight:700;font-size:12px;color:#526c80}.jc-org-group-head h3{margin:2px 0 4px;font-size:clamp(18px,2.3vw,24px);line-height:1.3}.jc-org-group-head p{margin:0;font-size:13px}.jc-org-area{display:inline-block;font-size:12px;font-weight:700;margin-top:5px;color:#06336c}.jc-org-group-committees{padding:6px 18px 10px}.jc-org-committee{padding:13px 0;border-bottom:1px solid #d1dce5}.jc-org-committee h4{font-size:16px;color:#06336c;margin:0 0 7px}.jc-org-committee details summary{font-weight:700;font-size:13px;cursor:pointer;color:#355d7a}.jc-org-committee dl{margin:6px 0 0}.jc-org-detail-link{display:inline-flex;margin-top:8px;padding:8px 12px;border:1px solid #06336c;border-radius:5px;font-size:13px;font-weight:700;color:#06336c;text-decoration:none}.jc-org-detail-link:hover{background:#06336c;color:white}.jc-officer-link{margin:0 18px 16px}.jc-president-greeting{min-height:100px;padding:20px;border:1px dashed #8398ad;border-radius:8px;color:#526c80;background:rgba(255,255,255,.6)}.jc-president-greeting p{font-weight:700;margin:0 0 5px}.jc-president-policy{margin:28px 0 10px;padding:20px 0 0;border-top:1px solid #b7cada}.jc-president-policy h3{margin:8px 0}.jc-org-group,.jc-statement-profile,.jc27-committee-list article{scroll-margin-top:24px}@media(max-width:700px){.jc-org-groups{grid-template-columns:1fr;gap:12px}.jc-org-group-head{padding:13px}.jc-org-group-head img{width:55px;height:72px}}
+
+/* approved A palette */ .jc-member-cta .jc-members-join-button{background:#071431;color:#f1c783;border-color:#071431}.jc-member-cta .jc-members-join-button:hover{color:#071431;background:#f1c783;border-color:#071431}
