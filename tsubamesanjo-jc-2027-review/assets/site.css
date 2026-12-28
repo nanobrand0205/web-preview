@@ -328,3 +328,9 @@ body{color:var(--jc-text);background:#fff}
 .jc-classic-grid .feature-tile__arrow{color:var(--jc-midnight);background:var(--jc-gold)}
 .desktop-nav a[aria-current]:after{background:var(--jc-gold-rule)}
 a:focus-visible,button:focus-visible,input:focus-visible{outline-color:#bd8b3c}
+
+/* Topics: four independent editorial categories; keep the original horizontal thumbnail strip. */
+.jc-topics-hero .inner-hero__photo{background:linear-gradient(90deg,rgba(250,249,247,.98) 0%,rgba(250,249,247,.92) 35%,rgba(250,249,247,.22) 69%,rgba(250,249,247,0) 100%),url('jc-activity-2026-3.webp') center 47%/cover no-repeat}
+.jc-topics:not(.jc-archive-page .jc-topics) .topics-filters{flex-wrap:wrap;align-items:center;gap:7px}
+.jc-topics .topics-filters button{white-space:nowrap}
+@media(max-width:680px){.jc-topics:not(.jc-archive-page .jc-topics) .topics-toolbar{flex-wrap:wrap;align-items:center;gap:9px}.jc-topics:not(.jc-archive-page .jc-topics) .topics-filters{flex:1 1 100%;gap:6px}.jc-topics .topics-filters button{white-space:normal;padding:7px 10px;font-size:12px}.jc-topics:not(.jc-archive-page .jc-topics) .topics-arrows{margin-left:auto}.jc-archive-page .jc-archive-filters{display:flex;flex-wrap:wrap;gap:6px}.jc-topics-hero .inner-hero__photo{background:linear-gradient(90deg,rgba(250,249,247,.95),rgba(250,249,247,.62) 70%,rgba(250,249,247,.20)),url('jc-activity-2026-3.webp') 60% center/cover no-repeat}}
