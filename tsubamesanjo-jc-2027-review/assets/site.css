@@ -323,7 +323,7 @@ body{color:var(--jc-text);background:#fff}
 .topics-heading .eyebrow,.jc-topics .eyebrow{color:var(--jc-blue)}
 .topics-filters button[aria-pressed=true],.jc-archive-filters button[aria-pressed=true]{background:var(--jc-blue);border-color:var(--jc-blue)}
 .jc-classic-grid .feature-tile{background:var(--jc-ivory);border-color:#e3ded5}
-.jc-classic-grid .feature-tile--history{border-top:3px solid var(--jc-gold-rule)}
+
 .jc-classic-grid .feature-tile__eyebrow em{color:var(--jc-blue)}
 .jc-classic-grid .feature-tile__arrow{color:var(--jc-midnight);background:var(--jc-gold)}
 .desktop-nav a[aria-current]:after{background:var(--jc-gold-rule)}
