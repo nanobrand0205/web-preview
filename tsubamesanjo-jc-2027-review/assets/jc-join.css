@@ -128,3 +128,34 @@ body[data-page="/join/"] .j27-join .j27-switch-anchor .j27-sticky-switch.j27-sti
 
 /* R19: mobile global navigation has exclusive interaction priority. Keep switch space so page does not jump. */
 body[data-page="/join/"] .j27-join[data-global-menu-open] .j27-sticky-switch{visibility:hidden!important;pointer-events:none!important}body[data-page="/join/"] #mobile-nav:not([hidden]){z-index:70;pointer-events:auto}body[data-page="/join/"]:has(#mobile-nav:not([hidden])) .j27-sticky-switch{visibility:hidden!important;pointer-events:none!important}
+
+/* R21: genuine member interviews in a compact, readable layout. */
+.j27-member-voices{margin-top:58px;padding-top:36px;border-top:1px solid #b7cada}
+.j27-voice-heading{max-width:770px;margin:0 0 25px}
+.j27-voice-heading h3{font-size:clamp(25px,3.1vw,36px);line-height:1.45;margin:6px 0 15px;color:#071431}
+.j27-voice-heading p{line-height:1.85;margin:8px 0;color:#25364d}
+.j27-voice-heading .j27-voice-note{font-size:13px;color:#526070}
+.j27-voice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.j27-voice-card{background:#fff;border:1px solid #d1dae6;border-top:3px solid #d4a158;border-radius:5px;padding:20px;display:flex;min-width:0;flex-direction:column}
+.j27-voice-person{display:flex;gap:18px;align-items:center}
+.j27-voice-person img{width:104px;height:104px;object-fit:cover;flex:none;display:block;border-radius:2px}
+.j27-voice-person h4{color:#071431;font-size:22px;line-height:1.4;margin:0 0 6px}
+.j27-voice-meta{color:#526070;font-size:14px;line-height:1.55;margin:0}
+.j27-voice-summary{font-size:15px;line-height:1.75;margin:15px 0 18px;min-height:3.5em;color:#243851}
+.j27-voice-details{border-top:1px solid #d1dae6;color:#25364d}
+.j27-voice-details summary{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:10px 12px;margin-top:12px;border:1px solid #06336c;border-radius:5px;cursor:pointer;font-weight:700;color:#06336c;background:#fff;list-style:none;gap:12px}
+.j27-voice-details summary::-webkit-details-marker{display:none}
+.j27-voice-details summary:after{content:"＋";font-size:19px;line-height:1}
+.j27-voice-details[open] summary:after{content:"−"}
+.j27-voice-details summary:hover,.j27-voice-details summary:focus-visible{color:#fff;background:#06336c}
+.j27-voice-details[open] summary{color:#fff;background:#06336c}
+.j27-voice-full{padding-top:21px;overflow-wrap:anywhere}
+.j27-voice-full h5{font-size:17px;color:#071431;margin:12px 0}
+.j27-voice-profile{margin:0 0 22px;font-size:14px}
+.j27-voice-profile>div{display:grid;grid-template-columns:105px minmax(0,1fr);gap:10px;border-bottom:1px solid #d1dae6;padding:9px 0}
+.j27-voice-profile dt{font-weight:700;color:#06336c}.j27-voice-profile dd{margin:0;line-height:1.7}
+.j27-voice-qa{border-top:1px solid #d1dae6;margin-top:16px;padding-top:14px}
+.j27-voice-qa h6{font-size:15px;color:#06336c;margin:0 0 12px;line-height:1.65;font-weight:700}
+.j27-voice-qa p{font-size:15px;line-height:1.8;white-space:normal;margin:0 0 9px}
+.j27-voice-qa .j27-voice-answer-label{font-weight:700;margin-top:10px;color:#071431}
+@media(max-width:680px){.j27-member-voices{margin-top:35px;padding-top:25px}.j27-voice-grid{grid-template-columns:1fr;gap:14px}.j27-voice-card{padding:16px}.j27-voice-person{gap:13px}.j27-voice-person img{width:88px;height:88px}.j27-voice-person h4{font-size:20px}.j27-voice-summary{min-height:0;margin:12px 0 14px}.j27-voice-profile>div{grid-template-columns:90px minmax(0,1fr)}}
