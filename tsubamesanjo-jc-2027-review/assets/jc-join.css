@@ -125,3 +125,6 @@ body[data-page="/join/"] .j27-join .j27-switch-anchor .j27-sticky-switch.j27-sti
 
 /* R15: distinct, labeled illustrative supporter photography. */
 .j27-join .j27-support-illustration-card{position:relative}.j27-join .j27-support-illustration-card figcaption{position:absolute;bottom:8px;right:8px;padding:4px 8px;margin:0;background:#fffE;color:#071431;font-size:12px;line-height:1.35;pointer-events:none}.j27-join .j27-support-illustration-card img{object-fit:cover;aspect-ratio:16/10}
+
+/* R19: mobile global navigation has exclusive interaction priority. Keep switch space so page does not jump. */
+body[data-page="/join/"] .j27-join[data-global-menu-open] .j27-sticky-switch{visibility:hidden!important;pointer-events:none!important}body[data-page="/join/"] #mobile-nav:not([hidden]){z-index:70;pointer-events:auto}body[data-page="/join/"]:has(#mobile-nav:not([hidden])) .j27-sticky-switch{visibility:hidden!important;pointer-events:none!important}
