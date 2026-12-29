@@ -354,3 +354,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline-color:#bd8b3c}
 @media(max-width:1150px){:root{--jc-header-height:94px}.site-header .site-logo .jc26-photo.jc-official-head{width:clamp(255px,44vw,380px)}}
 @media(max-width:680px){:root{--jc-header-height:65px}.site-header .site-logo .jc26-photo.jc-official-head{width:clamp(224px,64vw,260px)}}
 @media(max-width:360px){.site-header .mobile-menu-button{gap:4px;padding-inline:5px;font-size:9px;letter-spacing:.07em;width:68px;justify-content:center}.site-header .mobile-menu-icon i{width:18px}}
+
+/* R27: current members approved original LOM pattern 004.
+   Artwork unchanged; 80px clearspace on each side (over half the 149px shield width).
+   Keep R25 header height and scale only the whole brand image for each viewport. */
+.site-header .site-logo .jc26-photo.jc-official-head{width:clamp(280px,28vw,346px)}
+@media(max-width:1150px){.site-header .site-logo .jc26-photo.jc-official-head{width:clamp(250px,42vw,338px)}}
+@media(max-width:680px){.site-header .site-logo .jc26-photo.jc-official-head{width:clamp(224px,60vw,230px)}}
