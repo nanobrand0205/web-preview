@@ -1,0 +1,8 @@
+/* 2027 official live embeds; no stale post screenshots. */
+.jc-social-live{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.jc-social-live .jc-live-embed{height:440px;min-width:0;overflow:hidden;margin:0 0 12px;border:1px solid #e4e7eb;background:#fff;display:flex;align-items:flex-start;justify-content:center}
+.jc-social-live .jc-live-embed iframe{width:100%;max-width:100%;height:440px;border:0;display:block}
+.jc-live-x>a.twitter-timeline{align-self:center;text-align:center;color:#06336c;font-size:15px;font-weight:600;padding:1em;text-decoration:underline}
+.jc-social-live .jc-live-embed iframe[id^="twitter-widget"]{max-height:440px}
+.jc-social-live .jc-social-account{margin-top:auto}
+@media(max-width:1040px){.jc-social-live{grid-template-columns:1fr;gap:28px}.jc-social-live .jc-live-embed{max-width:500px;width:100%;margin-inline:auto}.jc-social-live .jc-social-account{max-width:500px;width:100%;margin-inline:auto}}
